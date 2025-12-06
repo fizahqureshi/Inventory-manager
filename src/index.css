@@ -11,3 +11,17 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+/* .active-link div {
+  background: linear-gradient(90deg,#4F46E5,#6D28D9);
+  color: white !important;
+  transform: translateX(4px);
+}
+
+.active-link svg {
+  color: white !important;
+} */
+/* keep navlink clean */
+a[aria-current="page"] {
+  color: #6D28D9 !important;
+  font-weight: 700;
+}
